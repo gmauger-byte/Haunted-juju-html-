@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> First Web Page</title>
+        <style>
+            :root {
+                --ghost-size: 6rem; /* adjust size if you want a bigger/smaller ghost */
+            }
+
+            body {
+                background-color: black;
+                color: rgb(255, 255, 0);
+                font-family: Arial, sans-serif;
+            }
+            h1 {
+                text-align: center;
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            }
+
+            /* ...existing code... */
+
+            .ghost {
+                /* make the ghost a fixed element so it can move around the viewport */
+                position: fixed;
+                top: 0;
+                left: 0;
+                font-size: var(--ghost-size);
+                /* keep it above other content and ignore pointer events */
+                z-index: 9999;
+                pointer-events: none;
+                will-change: transform;
+                /* animation that moves between corners */
+                animation: float-corners 12s ease-in-out infinite;
+            }
+
+            @keyframes float-corners {
+                0% {
+                    transform: translate(0, 0) rotate(0deg);
+                }
+                25% {
+                    transform: translate(calc(100vw - var(--ghost-size)), 0) rotate(8deg);
+                }
+                50% {
+                    transform: translate(calc(100vw - var(--ghost-size)), calc(100vh - var(--ghost-size))) rotate(0deg);
+                }
+                75% {
+                    transform: translate(0, calc(100vh - var(--ghost-size))) rotate(-8deg);
+                }
+                100% {
+                    transform: translate(0, 0) rotate(0deg);
+                }
+            }
+
+        </style>
+
+
+    </head>
+    <body>
+        <h1>My First Web Page</h1>
+        <h2>This is one of my favorite steelers moments</h2>
+        <h3>Probably the most memorable play of Juju's career</h3>
+        <h4>He'll forever be loved by Yinz for this hit</h4>
+        <h5>The entire NFL loved it, whether they want to admit it or not</h5>
+
+        <p>The fact that the commentators tried to paint Burfict as innocent made me sick. Dirtiest player in the NFL by FAR. Ruined Antonio Brown's career on a dirty hit. But Karma bites back.</p>
+
+        <img src = "https://sportshub.cbsistatic.com/i/r/2017/12/05/0654229a-cd34-4e02-b12e-65ddcbc1e6c7/thumbnail/1200x675/b5ee1831a0ad70c4e6b8d784719ad597/juju-smith-schuster.jpg" alt="Karma, Juju standing over Burfict.">
+
+        <br>
+
+        <a href="https://www.youtube.com/watch?v=fOfIObhGMe0">Watch karma unfold</a>
+
+        <!-- Playlist link -->
+        <a href="https://www.youtube.com/watch?v=eV1FZ2BEOCk" target="_blank" rel="noopener noreferrer">
+            Watch the playlist
+        </a>
+
+        <ul>
+            <li>pinata</li>
+            <li>costume contest</li>
+            <li>pumpkin carving</li>
+        </ul>
+    
+        <ol>
+            <li>spooky sharades</li>
+            <li>trick or treating</li>
+            <li>spooky cupcake baking</li>
+        </ol>
+
+        <div class="ghost">👻</div>
+
+        
+
+
+
+
+
+    </body>
+
+
+
+
+</html>
